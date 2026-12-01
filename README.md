@@ -6,9 +6,6 @@
   <img src="https://img.shields.io/badge/School-NYCU%20CS-0A66C2?style=flat-square" />
 </p>
 
-> [!NOTE]
-> 🔒 marks repositories that are kept private (e.g. due to course policy).
-
 ## 🗂️ Overview
 
 - [🤖 AI & Computer Vision](#-ai--computer-vision)
@@ -24,8 +21,8 @@
 | Course | What I did | Repo |
 | --- | --- | --- |
 | **Visual Recognition using Deep Learning** | Image classification (ResNeXt ensemble), object detection (DINO), instance segmentation (Mask R-CNN), image restoration (PromptIR) | [NYCU-VRDL](https://github.com/harry0816web/NYCU-VRDL) |
-| **Computer Vision** | Camera calibration, two-view geometry, structure from motion | 🔒 [NYCU-Computer-Vision](https://github.com/harry0816web/NYCU-Computer-Vision) |
-| **Introduction to Machine Learning** | Classic ML assignments and a CRNN-based final project | 🔒 [NYCU-Intro-to-ML](https://github.com/harry0816web/NYCU-Intro-to-ML) |
+| **Computer Vision** | Camera calibration, two-view geometry, structure from motion | [NYCU-Computer-Vision](https://github.com/harry0816web/NYCU-Computer-Vision) |
+| **Introduction to Machine Learning** | Classic ML assignments and a CRNN-based final project | [NYCU-Intro-to-ML](https://github.com/harry0816web/NYCU-Intro-to-ML) |
 | **Introduction to Artificial Intelligence** | Search (BFS / DFS / UCS / A*), decision trees & CNNs, diffusion and multi-view models | [NYCU-Intro-to-AI](https://github.com/harry0816web/NYCU-Intro-to-AI) |
 
 ## 🎬 Graphics & Multimedia
@@ -40,7 +37,7 @@
 
 | Course | What I did | Repo |
 | --- | --- | --- |
-| **Introduction to Operating Systems** | Shell implementation, system programming, and kernel / memory assignments in C | 🔒 [NYCU-Intro-to-OS](https://github.com/harry0816web/NYCU-Intro-to-OS) |
+| **Introduction to Operating Systems** | Shell implementation, system programming, and kernel / memory assignments in C | [NYCU-Intro-to-OS](https://github.com/harry0816web/NYCU-Intro-to-OS) |
 | **Computer Organization** | CPU datapath labs, from ALU to pipelined processor | [NYCU-Computer-Organization](https://github.com/harry0816web/NYCU-Computer-Organization) |
 | **Introduction to Algorithms** | Sorting, divide & conquer, DP, and graph algorithms in C++ | [NYCU-Intro-to-Algorithm](https://github.com/harry0816web/NYCU-Intro-to-Algorithm) |
 
@@ -49,7 +46,7 @@
 | Course | What I did | Repo |
 | --- | --- | --- |
 | **CCNA** | Cisco networking labs in Packet Tracer: switching, routing, and network design | [NYCU-CCNA](https://github.com/harry0816web/NYCU-CCNA) |
-| **Computer Security Capstone** | Hands-on attack & defense projects, ending with a CTF | 🔒 [NYCU-CSC](https://github.com/harry0816web/NYCU-CSC) |
+| **Computer Security Capstone** | Hands-on attack & defense projects, ending with a CTF | [NYCU-CSC](https://github.com/harry0816web/NYCU-CSC) |
 
 ## 📊 Data & Math
 
